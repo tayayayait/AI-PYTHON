@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Immigration CRM</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          container: {
+            center: true,
+            screens: {
+              lg: '1280px',
+              md: '1024px',
+              sm: '480px',
+            },
+            padding: {
+              DEFAULT: '24px',
+              md: '16px',
+              sm: '16px',
+            },
+          },
+          extend: {
+            colors: {
+              brand: {
+                primary: '#1F4B99',
+                primaryHover: '#1A3F82',
+                accent: '#0EA5A4',
+              },
+              neutral: {
+                bg: '#F6F7F9',
+                surface: '#FFFFFF',
+                border: '#E5E7EB',
+                textStrong: '#111827',
+                text: '#374151',
+                textMuted: '#6B7280',
+              },
+              status: {
+                success: '#16A34A',
+                info: '#2563EB',
+                warning: '#F59E0B',
+                danger: '#DC2626',
+                pending: '#9CA3AF',
+              },
+            },
+            fontFamily: {
+              sans: ['Inter', 'Noto Sans KR', 'system-ui', 'sans-serif'],
+            },
+            borderRadius: {
+              sm: '4px',
+              md: '8px',
+              pill: '999px',
+            },
+            boxShadow: {
+              card: '0 1px 2px rgba(0,0,0,0.06)',
+              modal: '0 12px 24px rgba(0,0,0,0.16)',
+            },
+            fontSize: {
+              h1: ['24px', { lineHeight: '32px', fontWeight: '700' }],
+              h2: ['20px', { lineHeight: '28px', fontWeight: '700' }],
+              h3: ['16px', { lineHeight: '24px', fontWeight: '700' }],
+              body: ['14px', { lineHeight: '20px', fontWeight: '400' }],
+              caption: ['12px', { lineHeight: '16px', fontWeight: '400' }],
+            },
+            transitionDuration: {
+              fast: '120ms',
+              normal: '200ms',
+              slow: '280ms',
+            },
+            spacing: {
+              base: '8px',
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap');
+      body {
+        font-family: 'Inter', 'Noto Sans KR', sans-serif;
+        background-color: #F6F7F9;
+        color: #374151;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
